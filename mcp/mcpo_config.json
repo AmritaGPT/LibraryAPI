@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "koha-library": {
+      "command": "/home/aparichit/LibAPI/.venv/bin/python3",
+      "args": [
+        "/home/aparichit/LibAPI/mcp/mcp_server.py"
+      ],
+      "env": {
+        "LIBAPI_URL": "http://localhost:8765",
+        "LIBAPI_KEY": "libapi-secret-change-me-in-prod"
+      }
+    }
+  }
+}
