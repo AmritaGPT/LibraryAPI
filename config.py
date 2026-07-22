@@ -15,3 +15,8 @@ DB_USER        = os.getenv("DB_USER", "libapi_ro")
 DB_PASS        = os.getenv("DB_PASS", "")
 
 API_KEY        = os.getenv("API_KEY", "libapi-secret-change-me-in-prod")
+
+# Rate limiting configuration
+RATE_LIMIT_REQUESTS = int(os.getenv("RATE_LIMIT_REQUESTS", 120))
+RATE_LIMIT_WINDOW   = int(os.getenv("RATE_LIMIT_WINDOW", 60))
+
